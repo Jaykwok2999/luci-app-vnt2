@@ -61,12 +61,12 @@ Automatically open required ports for each instance and create independent firew
 ## Run the following command in the terminal to download and install:
 
 ```bash
-curl -fsSL "https://gitlab.com/whzhni/tailscale/-/raw/main/Auto_Install_Script.sh" | sh -s luci-app-vnt2
+curl -fsSL "https://gitlab.com/Jaykwok2999/tailscale/-/raw/main/Auto_Install_Script.sh" | sh -s luci-app-vnt2
 ```
 
 ## Or:
 
 ```bash
-wget -q -O - "https://gitlab.com/whzhni/tailscale/-/raw/main/Auto_Install_Script.sh" | sh -s luci-app-vnt2
+wget -q -O - "https://gitlab.com/Jaykwok2999/tailscale/-/raw/main/Auto_Install_Script.sh" | sh -s luci-app-vnt2
 ```
 ```
