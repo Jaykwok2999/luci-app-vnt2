@@ -1,7 +1,7 @@
 
 # LuCI - VNT2 Networking Management Interface [VNT/VNTS Setup Guide](Image/en_README.md)
 
-> **Language:** [中文](CN_README.md) | English
+> **Language:** [English](EN_README.md) | 中文]
 
 
 > luci-app-vnt2 – A frontend for managing VNT virtual networking on OpenWrt LuCI, supporting multi-instance concurrency, real-time monitoring, one‑click updates, and automatic firewall passthrough.
