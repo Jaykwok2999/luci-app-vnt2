@@ -63,11 +63,11 @@
   
 ## 终端执行以下命令下载安装
 ```bash
-  curl -fsSL "https://gitlab.com/whzhni/tailscale/-/raw/main/Auto_Install_Script.sh" | sh -s luci-app-vnt2
+  curl -fsSL "https://gitlab.com/Jaykwok2999/tailscale/-/raw/main/Auto_Install_Script.sh" | sh -s luci-app-vnt2
   ```
   ## 或
   ```bash
-  wget -q -O - "https://gitlab.com/whzhni/tailscale/-/raw/main/Auto_Install_Script.sh" | sh -s luci-app-vnt2
+  wget -q -O - "https://gitlab.com/Jaykwok2999/tailscale/-/raw/main/Auto_Install_Script.sh" | sh -s luci-app-vnt2
   ```
 
 
